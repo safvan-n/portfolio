@@ -55,7 +55,7 @@ const About = () => {
               className="relative w-72 h-96 rounded-2xl overflow-hidden border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.6)] z-10"
             >
               <img
-                src="src/components/WhatsApp Image 2026-03-22 at 9.19.40 PM.jpeg"
+                src="/about-safwan.jpg"
                 alt="Safwan standing portrait"
                 className="w-full h-full object-cover scale-105"
               />
